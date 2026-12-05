@@ -1,0 +1,35 @@
+{
+  "item": {
+    "id": "cn.ringkit.flappy",
+    "restype": "quick_app",
+    "name": "像素鸟",
+    "description": "「像素鸟」把最经典的一指玩法搬到了手环上：屏幕任何一个位置都是起飞键，轻触一下，小鸟向上窜一截，松手就开始下坠。你要做的只有一件事——在上下两根管道之间，找到那条刚好够宽的缝隙。\n每穿过一组管道得 1 分，分数越高，管道移动得越快。缺口位置每局随机，没有背板，也没有固定套路。撞到管道、地面，或者让小鸟掉出屏幕，本局结束，长震提醒。\n为了小屏重新画过整套画面：青绿色的天空、飘动的云、起伏的丘陵、会滚动的草地，还有一只会扇翅膀的黄色小鸟。管道带加粗的关口，远远就能看清缺口在哪。\n最高分保存在手环本地。10 分铜牌、20 分银牌、30 分金牌，结算面板会告诉你这一局拿到了什么。\n完全离线，不申请网络权限，不采集任何数据。",
+    "preview": [
+      "media/封面图-1350x900.png",
+      "media/预览图-1-1080x1920.png",
+      "media/预览图-3-1080x1920.png"
+    ],
+    "icon": "media/图标-512.png",
+    "cover": "media/封面图-1500x1000.jpg",
+    "author": [
+      {
+        "name": "gggj",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/cn.ringkit.flappy.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/cn.ringkit.flappy.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
